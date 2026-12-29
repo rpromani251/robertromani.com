@@ -1,0 +1,11 @@
+:root{color-scheme:light dark;--fg:#1c1c1a;--mut:#63635e;--bg:#fdfdfb;--link:#8a1f2d}
+@media(prefers-color-scheme:dark){:root{--fg:#e8e7e2;--mut:#a3a29b;--bg:#171716;--link:#f0929e}}
+body{max-width:40rem;margin:0 auto;padding:3.5rem 1.25rem;font:1.0625rem/1.6 Charter,"Iowan Old Style",Georgia,serif;color:var(--fg);background:var(--bg)}
+nav{display:flex;gap:1.25rem;margin-bottom:3rem}
+nav a[aria-current]{color:var(--fg);text-decoration:none}
+a{color:var(--link);text-underline-offset:.18em}
+h1{font-size:1.9rem;line-height:1.2;margin:0 0 1rem}
+h2{font-size:1.2rem;margin:2.5rem 0 .75rem}
+h3{font-size:1.0625rem;margin:1.75rem 0 .25rem}
+p{margin:0 0 1rem}
+.meta{color:var(--mut);margin-bottom:.35rem}
